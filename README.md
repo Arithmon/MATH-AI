@@ -2,7 +2,7 @@
 
 This repository is the minimal executable artifact accompanying the paper:
 
-> Brieuc de La Fournière. *Failure-Driven Verification in Human–AI Mathematics: An Explicit K3 Case Study.* Accepted as a poster at the [6th Workshop on Mathematical Reasoning and AI (MATH-AI)](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559), NeurIPS 2026, Atlanta, December 12, 2026 (non-archival). Preprint: [doi:10.5281/zenodo.23117970](https://doi.org/10.5281/zenodo.23117970).
+> Brieuc de La Fournière. *Failure-Driven Verification in Human–AI Mathematics: An Explicit K3 Case Study.* Accepted as a poster at the [6th Workshop on Mathematical Reasoning and AI (MATH-AI)](https://neurips.cc/virtual/2026/loc/atlanta/168465), NeurIPS 2026, Atlanta, December 12, 2026 (non-archival). Preprint: [doi:10.5281/zenodo.23117970](https://doi.org/10.5281/zenodo.23117970).
 
 The bundle was prepared for double-blind review and is unchanged since; only this README was updated after de-anonymization.
 
